@@ -1,0 +1,32 @@
+body {
+  background: #f4f7fb;
+  color: #1f2937;
+  font-family: Tahoma, Arial, sans-serif;
+}
+.container { max-width: 900px; }
+.card { border-radius: 18px; }
+.form-control {
+  min-height: 46px;
+  border-radius: 10px;
+}
+.form-control:focus {
+  border-color: #86b7fe;
+  box-shadow: 0 0 0 .2rem rgba(13, 110, 253, .12);
+}
+.btn { min-height: 44px; border-radius: 10px; }
+.student-card {
+  background: #f8fafc;
+  border: 1px solid #e5eaf1;
+  border-radius: 12px;
+  padding: 14px;
+  height: 100%;
+}
+.student-card h3 { font-size: 1rem; font-weight: 700; }
+.student-card p { margin-bottom: 5px; color: #64748b; }
+.report-summary {
+  background: #eef8f1;
+  border: 1px solid #ccebd5;
+  border-radius: 12px;
+  padding: 16px;
+}
+.report-name { padding: 8px 12px; border-bottom: 1px solid #edf0f4; }
